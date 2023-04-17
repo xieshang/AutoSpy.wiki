@@ -1,1 +1,9 @@
-Welcome to the AutoSpy wiki!
+因为懒，一直没有出个比较方便大家查找问题的地方，花点时间整理一下吧
+
+# 安装教程
+1、Faker佬的教程（2022.9.6）：https://thin-hill-428.notion.site/Spy-abac16b82bec43c3845071b8fe81361f
+
+# 故障排查
+这里会以关键字的形式展示，找答案请看看下面的《关键字》是否出现在你的问题里，然后按照教程去处理。
+
+1、tow different IP（俗称：锁库）
