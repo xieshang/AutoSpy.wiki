@@ -6,4 +6,5 @@
 # 故障排查
 这里会以关键字的形式展示，找答案请看看下面的《关键字》是否出现在你的问题里，然后按照教程去处理。
 
-1、[two-different-IP（俗称：锁库）](./two-different-IP（俗称：锁库）)
+* [two-different-IP（俗称：锁库）](./two-different-IP（俗称：锁库）)
+* [bakup_ql_cfg、auto_backup等包含backup问题（自动备份青龙config.sh出错）](./bakup_ql_cfg、auto_backup等包含backup问题（自动备份青龙config.sh出错）)
