@@ -36,3 +36,6 @@ docker logs -n 100 -f auto_spy
 
 ##tg里发送spy，查看是否有反应
 ```
+
+如果你使用的是openclash，可以参考下图设置，开启切换自动断开旧链接
+![image](https://user-images.githubusercontent.com/1411757/232363595-6053e123-ab3d-49d1-980d-bd1e75e6693b.png)
