@@ -8,3 +8,4 @@
 
 * [two-different-IP（俗称：锁库）](./two-different-IP（俗称：锁库）)
 * [bakup_ql_cfg、auto_backup等包含backup问题（自动备份青龙config.sh出错）](./bakup_ql_cfg、auto_backup等包含backup问题（自动备份青龙config.sh出错）)
+* [升级、订阅等出现 json.decoder.JSONDecodeError: Expecting value: line 1 column 1](./升级、订阅等出现 json.decoder.JSONDecodeError: Expecting value: line 1 column 1)
