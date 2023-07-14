@@ -2,6 +2,7 @@
 
 # 安装教程
 1、[Faker佬的教程（2022.9.6）](https://thin-hill-428.notion.site/Spy-abac16b82bec43c3845071b8fe81361f)
+2、[代理配置](./%E4%BB%A3%E7%90%86%E9%85%8D%E7%BD%AE)
 
 # 插件使用
 1、[扫线报](./扫线报)
